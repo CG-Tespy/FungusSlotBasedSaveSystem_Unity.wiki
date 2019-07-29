@@ -1,33 +1,33 @@
 A modified version of Fungus's built-in FlowchartData. Each instance encapsulates the state of a single Flowchart, including its variables and blocks.
 
-'''Inherits from:''' SaveData
-'''Namespace:''' CGTUnity.Fungus.SaveSystem
+'''Inherits from:''' SaveData<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem  
 
-=== Public Properties ===
-'''string FlowchartName'''
-'''Readable:''' yes
-'''Writable:''' yes
 
-The following var lists contain the states of a Flowchart's variables. 
-'''List<nowiki><StringVar><nowiki> stringVars'''
-'''Readable:''' yes
-'''Writable:''' yes
+== Public Properties ==
+'''string FlowchartName''' <br/>
+* '''Readable:''' yes<br/>
+* '''Writable:''' yes<br/>
 
-'''List<nowiki><IntVar><nowiki> intVars'''
-'''Readable:''' yes
-'''Writable:''' yes
+'''List<nowiki><StringVar></nowiki> stringVars'''<br/>
+* '''Readable:''' yes<br/>
+* '''Writable:''' yes<br/>
 
-'''List<nowiki><FloatVar><nowiki> floatVars'''
-'''Readable:''' yes
-'''Writable:''' yes
+'''List<nowiki><IntVar></nowiki> intVars'''<br/>
+* '''Readable:''' yes<br/>
+* '''Writable:''' yes<br/>
 
-'''List<nowiki><BoolVar><nowiki> boolVars'''
-'''Readable:''' yes
-'''Writable:''' yes
+'''List<nowiki><FloatVar></nowiki> floatVars'''<br/>
+* '''Readable:''' yes<br/>
+* '''Writable:''' yes<br/>
 
-'''List<nowiki><BlockData><nowiki> blocks'''
-'''Readable:''' yes
-'''Writable:''' yes
+'''List<nowiki><BoolVar></nowiki> boolVars'''<br/>
+* '''Readable:''' yes<br/>
+* '''Writable:''' yes<br/>
+
+'''List<nowiki><BlockData></nowiki> blocks'''<br/>
+* '''Readable:''' yes<br/>
+* '''Writable:''' yes<br/>
 * Contains the states of the blocks of the Flowchart this was set for.
 
 == Constructors ==
@@ -40,6 +40,9 @@ The following var lists contain the states of a Flowchart's variables.
 == Public Methods ==
 '''virtual void SetFrom(Flowchart flowchart)'''
 * Clears own state before altering it to fit the passed flowchart
+
+'''override void Clear()'''
+* Clears own state.
 
 '''static FlowchartData CreateFrom(Flowchart flowchart)'''
 * Creates and returns a FlowchartData with state fitting the passed Flowchart.
