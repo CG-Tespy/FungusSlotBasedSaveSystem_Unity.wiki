@@ -1,0 +1,45 @@
+A modified version of Fungus's built-in FlowchartData. Each instance encapsulates the state of a single Flowchart, including its variables and blocks.
+
+'''Inherits from:''' SaveData
+'''Namespace:''' CGTUnity.Fungus.SaveSystem
+
+=== Public Properties ===
+'''string FlowchartName'''
+'''Readable:''' yes
+'''Writable:''' yes
+
+The following var lists contain the states of a Flowchart's variables. 
+'''List<nowiki><StringVar><nowiki> stringVars'''
+'''Readable:''' yes
+'''Writable:''' yes
+
+'''List<nowiki><IntVar><nowiki> intVars'''
+'''Readable:''' yes
+'''Writable:''' yes
+
+'''List<nowiki><FloatVar><nowiki> floatVars'''
+'''Readable:''' yes
+'''Writable:''' yes
+
+'''List<nowiki><BoolVar><nowiki> boolVars'''
+'''Readable:''' yes
+'''Writable:''' yes
+
+'''List<nowiki><BlockData><nowiki> blocks'''
+'''Readable:''' yes
+'''Writable:''' yes
+* Contains the states of the blocks of the Flowchart this was set for.
+
+== Constructors ==
+'''FlowchartData()'''
+* Default
+
+'''FlowchartData(Flowchart flowchart)'''
+* Changes own state to fit the passed flowchart
+
+== Public Methods ==
+'''virtual void SetFrom(Flowchart flowchart)'''
+* Clears own state before altering it to fit the passed flowchart
+
+'''static FlowchartData CreateFrom(Flowchart flowchart)'''
+* Creates and returns a FlowchartData with state fitting the passed Flowchart.
