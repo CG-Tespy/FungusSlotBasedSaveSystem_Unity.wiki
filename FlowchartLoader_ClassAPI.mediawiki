@@ -1,0 +1,7 @@
+Default module for loading into the scene's Flowcharts.
+
+'''Inherits from:''' <nowiki>SaveLoader<FlowchartData></nowiki><br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Public Methods ==
+'''override bool Load(FlowchartData data)'''
