@@ -1,0 +1,15 @@
+Contains the state of a NarrativeLog from [https://github.com/CG-Tespy/Fungus-Slot-based-Narrative-System this system.] Depends on said system.
+
+'''Inherits from:''' SaveData<br/>
+'''Namespace:''' CGTUnity.Fungus.NarrativeLogSystem<br/>
+
+== Public Properties ==
+'''virtual List<Entry> Entries'''
+* '''Readable:''' yes
+* '''Writable:''' through its methods
+
+== Constructors ==
+'''NarrativeLogData()'''
+* Default
+
+'''NarrativeLogData(<nowiki>ICollection<Entry></nowiki> entries)'''
