@@ -1,0 +1,24 @@
+Simply named 'Signals' in the namespace, this static class helps notify objects about certain things going on in the system.
+
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Public Fields ==
+'''static UnityAction<nowiki><SaveData></nowiki> SaveCreated'''
+* For when SaveData (other than GameSaveData) is created.
+
+'''static UnityAction<nowiki><GameSaveData></nowiki> GameSaveCreated'''
+
+'''static UnityAction<nowiki><GameSaveData, string, string></nowiki> GameSaveWritten'''
+* For when GameSaveData is written to disk.
+
+'''static UnityAction<nowiki><GameSaveData, string, string></nowiki> GameSaveErased'''
+
+
+'''static UnityAction<nowiki><GameSaveData, string, string></nowiki> GameSaveRead''
+
+'''static UnityAction<nowiki><SaveSlot, GameSaveData></nowiki> SaveSlotUpdated'''
+* For when a SaveSlot gets a GameSaveData instance (possibly null) assigned to it
+
+'''static UnityAction<nowiki><SaveSlot></nowiki> SaveSlotClicked'''
+
+'''static UnityAction<nowiki><GameSaveData></nowiki> GameLoaded'''
