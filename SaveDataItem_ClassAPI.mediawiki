@@ -1,0 +1,18 @@
+Like Fungus' built-in SaveDataItem class, but slightly-modified to better fit the design of this slot-based save system.
+
+'''Inherits from:''' SaveData<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Public Properties ==
+'''virtual string DataType'''
+* '''Readable:''' yes
+* '''Writable:''' no
+* Name of the data type of what this encapsulates. Makes it easier for SaveLoaders to know how to deal with instances of these.
+
+'''virtual string Data'''
+* '''Readable:''' yes
+* '''Writable:''' no
+* Usually-jsonified SaveData that this encapsulates.
+
+'''static SaveDataItem CreateFrom(string dataType, string data)'''
+* Factory method to create new instances of these.
