@@ -2,20 +2,20 @@ Abstract class for objects meant to create save data in a scene. The generic ver
 
 
 
-'''Inherits from:''' MonoBehaviour
-'''Implements:''' ISaveDataItemsEncoder
-'''Namespace:''' CGTUnity.Fungus.SaveSystem
+'''Inherits from:''' MonoBehaviour<br/>
+'''Implements:''' ISaveDataItemsEncoder<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
-== ''Non-generic Version'' ==
+== Non-generic Version ==
 
-== Non-Generic Public Methods ==
+=== Non-Generic Public Methods ===
 '''abstract IList<nowiki><SaveDataItem></nowiki> CreateItems()'''
 * Returns the SaveData this is primarily for into an IList of SaveDataItems. For non-GameSaver subclasses, it's to help the GameSaver do its job.
 
 ----
 
-== ''Generic Version'' ==
+== Generic Version ==
 
-== Notes ==
+=== Notes ===
 * The type argument has to be a class that subclasses this system's SaveData. 
 * Has a protected field containing the type of said type argument. You may want to subclass this instead of the non-generic version, so you can set the SaveDataItems' DataType property to the type object's Name property.
