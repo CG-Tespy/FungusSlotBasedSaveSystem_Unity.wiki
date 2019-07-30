@@ -1,0 +1,54 @@
+Main manager of the save system's UI, meant to be the main interface between said UI and objects outside the system.
+
+'''Inherits from:''' MonoBehaviour<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Inspector Fields ==
+If not filled in, the instance will try filling them in itself on Awake.
+
+'''protected GameLoader gameLoader'''<br/>
+'''protected GameSaver gameSaver'''<br/>
+'''protected SaveSlotManager slotManager'''<br/>
+'''protected SaveManager saveManager'''<br/>
+
+== Public Methods ==
+=== Saving ===
+'''virtual void SaveToSlot(int slotNumber)'''
+* Creates new GameSaveData with the passed slotNumber, and gets it written to disk, getting it assigned to the appropriate slot.
+
+'''virtual void SaveToSlot(SaveSlot slot)'''<br/>
+
+'''virtual void SaveToSlot(GameSaveData saveData)'''
+
+'''virtual void SaveToSelectedSlot()'''
+----
+=== Loading ===
+'''virtual void LoadFromSlot(int slotNumber)'''
+* Loads GameSaveData assigned to the slot with the passed number.
+
+'''virtual void LoadFromSlot(SaveSlot slot)'''<br/>
+
+'''virtual void LoadFromSlot(GameSaveData saveData)'''
+
+'''virtual void LoadFromSelectedSlot()'''
+----
+=== Erasing ===
+
+'''virtual void ClearSlot(int slotNumber)'''
+* Erases the save data from the slot with the passed number, and from disk.
+
+'''virtual void ClearSlot(SaveSlot slot)'''
+
+'''virtual void ClearSlot(GameSaveData saveData)'''
+
+'''virtual void ClearSelectedSlot()'''
+----
+=== Save-retrieval ===
+'''virtual GameSaveData GetSaveFromSlot(int slotNumber)'''
+* Checks the slot with the passed number and returns what GameSaveData it has.
+
+=== Menu Display ===
+'''virtual void Open()'''
+
+'''virtual void Close()'''
+----
