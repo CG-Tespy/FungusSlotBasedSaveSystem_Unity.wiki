@@ -1,0 +1,14 @@
+Contains functionality common to SaveReaders and SaveWriters.
+
+'''Inherits from:''' ScriptableObject<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Inspector Fields ==
+'''protected ReadWriteEncoding encoding'''
+* The encoding deciding how this reads from or writes to files.
+
+'''protected string savePrefix'''
+* The first part of the save files' names that this works with.
+
+'''protected string fileExtension'''
+* Decides exactly type of file that this reads from or writes to.
