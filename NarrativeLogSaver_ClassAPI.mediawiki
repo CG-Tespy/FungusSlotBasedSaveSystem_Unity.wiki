@@ -1,0 +1,12 @@
+Saves the state of a NarrativeLog from [https://github.com/CG-Tespy/Fungus-Slot-based-Narrative-System this system.] Depends on said system.
+
+'''Inherits from:''' DataSaver<nowiki><NarrativeLogData></nowiki><br/>
+'''Namespace:''' CGTUnity.Fungus.NarrativeLogSystem<br/>
+
+== Inspector Fields ==
+'''protected NarrativeLog toSave'''
+----
+== Public Methods ==
+'''virtual NarrativeLogData CreateSave()'''
+
+'''override IList<SaveDataItem> CreateItems()'''
