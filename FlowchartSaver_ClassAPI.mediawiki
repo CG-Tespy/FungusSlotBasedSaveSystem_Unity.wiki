@@ -1,4 +1,4 @@
-Creates save data for Flowcharts in the current scene.
+Default module for creating save data for Flowcharts in the current scene.
 
 '''Inherits:''' DataSaver<nowiki><FlowchartData></nowiki><br/>
 '''Implements:''' 
