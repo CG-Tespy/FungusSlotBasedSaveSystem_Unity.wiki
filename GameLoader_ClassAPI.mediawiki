@@ -1,0 +1,14 @@
+Loads GameSaveData. Relies mainly on subloaders such as the FlowchartLoader to do much of the work. How much of a GameSaveData's data a GameLoader can work depends on the subloaders attached to the same GameObject.
+
+'''Inherits from:''' SaveLoader<nowiki><GameSaveData></nowiki><br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Public Methods ==
+'''override bool Load(GameSaveData saveData)'''
+* Loads the passed data after loading the appropriate scene
+
+'''virtual void LoadState(GameSaveData saveData)'''
+* Like Load(), but doesn't start by loading a scene.
+
+
+
