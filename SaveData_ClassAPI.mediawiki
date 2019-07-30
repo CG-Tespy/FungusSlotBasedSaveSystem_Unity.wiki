@@ -1,4 +1,4 @@
-The abstract base class of all save data that the loaders and savers work with. Subclass this when extending the system to save data types that the system doesn't support by default.
+The abstract base class of all save data that the loaders and savers work with '''(not to be confused with Fungus's built-in SaveData class)'''. Subclass this when extending the system to save data types that the system doesn't support by default.
 
 '''Namespace:''' CGTUnity.Fungus.SaveSystem
 
