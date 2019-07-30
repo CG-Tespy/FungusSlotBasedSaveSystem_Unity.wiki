@@ -1,0 +1,22 @@
+Helps signify where into a game the player has gotten, so that when a GameSaveData is loaded, the game can react appropriately.
+
+'''Inherits from:''' [http://fungusdocs.snozbot.com/class_fungus_1_1_command.html Command]<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Inspector Fields ==
+'''string key'''
+* Main factor deciding if blocks with the SaveDataLoaded event handler execute or not.
+----
+
+== Public Properties ==
+static string latestExecuted
+* '''Readable:''' yes
+* '''Writable:''' yes
+----
+
+== Public Methods ==
+'''override void OnEnter()'''
+
+'''static ProgressMarker FindWithKey(string key)'''
+* Returns the ProgressMarker in the scene with the passed key, if there is any. Null otherwise.
+----
