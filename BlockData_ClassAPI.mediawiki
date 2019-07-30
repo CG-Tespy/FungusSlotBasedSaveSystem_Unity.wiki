@@ -1,0 +1,27 @@
+Contains data about the state of a Block in a Flowchart.
+
+'''Inherits from:''' SaveData<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Public Properties ==
+'''virtual string BlockName'''
+* Name of the block this was made for.
+
+'''virtual int CommandIndex'''
+* Index of the command that the block was executing. Is negative if there was none.
+
+'''virtual bool WasExecuting'''
+* Whether or not the block was executing.
+
+== Constructors ==
+
+'''BlockData()'''
+
+'''BlockData(string blockName, int commandIndex = -1)'''
+
+'''BlockData(Block block)'''
+
+== Public Methods ==
+
+'''virtual void SetFrom(Block block)'''
+* Sets the state data this holds based on the passed Block.
