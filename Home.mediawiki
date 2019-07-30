@@ -1,0 +1,47 @@
+Welcome to the Fungus-Slot-based-Save-System wiki!
+
+== API Documentation ==
+
+[[SaveManager_ClassAPI|SaveManager]]<br/>
+
+=== Save Data Types ===
+[[SaveDataItem_ClassAPI|SaveDataItem]]<br/>
+[[BlockData_ClassAPI|BlockData]] <br/>
+[[FlowchartData_ClassAPI|FlowchartData]]<br/>
+[[GameSaveData_ClassAPI|GameSaveData]]<br/>
+[[NarrativeLogData_ClassAPI|NarrativeLogData]]<br/>
+
+=== Save Data Creators ===
+[[DataSaver_ClassAPI|DataSaver]]<br/>
+[[FlowchartSaver_ClassAPI|FlowchartSaver]]<br/>
+[[NarrativeLogSaver_ClassAPI|NarrativeLogSaver]]<br/>
+[[GameSaver_ClassAPI|GameSaver]]<br/>
+
+=== Save Data Loaders ===
+[[GameLoader_ClassAPI|GameLoader]]<br/>
+[[FlowchartLoader_ClassAPI|FlowchartLoader]]<br/>
+[[NarrativeLogLoader_ClassAPI|NarrativeLogLoader]]<br/>
+
+=== UI Components ===
+[[SaveMenu_ClassAPI|SaveMenu]]<br/>
+[[SaveSlotManager_ClassAPI|SaveSlotManager]]<br/>
+[[SaveSlot_ClassAPI|SaveSlot]]<br/>
+
+=== Disk Accessors ===
+[[SaveDiskAccessor_ClassAPI|SaveDiskAccessor]]<br/>
+[[SaveReader_ClassAPI|SaveReader]]<br/>
+[[SaveWriter_ClassAPI|SaveWriter]]<br/>
+
+=== Fungus Commands ===
+[[ProgressMarker_ClassAPI|ProgressMarker]]<br/>
+
+=== Fungus Event Handlers ===
+[[SaveDataLoaded_ClassAPI|SaveDataLoaded]]<br/>
+
+=== Interfaces ===
+[[ISaveLoader_ClassAPI|ISaveLoader]]<br/>
+[[ISaveCreator_ClassAPI|ISaveCreator]]<br/>
+[[IGroupSaver_ClassAPI|IGroupSaver]]<br/>
+
+=== Static Classes ===
+[[SaveSystemSignals_ClassAPI|SaveSystemSignals]]<br/>
