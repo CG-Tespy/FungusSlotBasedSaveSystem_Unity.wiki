@@ -1,0 +1,26 @@
+Writes saves to disk to be later retrieved, usually when the game starts up.
+
+'''Inherits from:''' SaveFileAccessor<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Inspector Fields ==
+'''protected bool writeEncrypted'''
+* For when you want to make it harder for players to cheat by editing the save data. Experimental.
+----
+
+== Public Fields ==
+'''UnityAction<GameSaveData, string, string> GameSaveWritten'''
+* Invoked when this particular SaveWriter writes GameSaveData. Params: saveData, filePath, fileName
+----
+
+== Public Methods ==
+'''virtual bool WriteOneToDisk(GameSaveData saveData, string saveDir)'''
+* Writes the passed save data to the passed save directory, returning true if successful, or false otherwise.
+
+'''virtual bool WriteOneToDisk(GameSaveData saveData, string saveDir, out string outputDir)'''
+* Like WriteOneToDisk(GameSaveData, string), but (if successful) puts the save file's exact location into the passed outputDir. 
+
+'''virtual bool WriteAllToDisk(IList<GameSaveData> saveDatas, string saveDir)'''
+* Writes the passed list of save datas to the passed save directory, returning true if successful, or false otherwise.
+----
+
