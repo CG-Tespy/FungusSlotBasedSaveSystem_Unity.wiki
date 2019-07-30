@@ -1,0 +1,24 @@
+Creates save data for Flowcharts in the current scene.
+
+'''Inherits:''' DataSaver<nowiki><FlowchartData></nowiki><br/>
+'''Implements:''' 
+* <nowiki>ISaveCreator<FlowchartData, Flowchart> </nowiki>
+* <nowiki>IGroupSaver<FlowchartData></nowiki>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Inspector Fields ==
+'''protected Flowchart[] flowcharts'''
+* Decides which Flowcharts get their states saved.
+
+== Public Methods ==
+'''virtual FlowchartData CreateSave(Flowchart flowchart)'''
+* Creates a single FlowchartData object from the passed Flowchart
+
+'''virtual IList<FlowchartData> CreateSaves()'''
+* Creates one FlowchartData for each Flowchart registered with this Saver, returning them all in a list.
+
+'''virtual IList<SaveDataItem> CreateItems()'''
+* Creates and returns a list of SaveDataItems created from each flowchart registered with this Saver.
+
+'''virtual SaveDataItem CreateItem(Flowchart flowchart)'''
+* Creates a and returns a single SaveDataItem from the passed Flowchart.
