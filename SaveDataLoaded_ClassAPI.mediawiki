@@ -1,0 +1,13 @@
+Event Handler to be executed when a GameSaveData is loaded. Blocks with this event-handler execute even before those with GameStarted event handlers.
+
+'''Inherits from:''' [http://fungusdocs.snozbot.com/class_fungus_1_1_event_handler.html EventHandler]<br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Inspector Fields ==
+'''protected string[] ProgressMarkerKeys'''
+----
+
+== Public Methods ==
+'''static void NotifyEventHandlers(string _savePointKey)'''
+* Makes SaveDataLoadeds execute if they have the passed key registered with them.
+----
