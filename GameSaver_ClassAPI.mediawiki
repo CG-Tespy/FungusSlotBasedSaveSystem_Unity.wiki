@@ -1,0 +1,19 @@
+Main object creating GameSaveData. Relies on other DataSavers attached to the same GameObject to do the bulk of the work.
+
+'''Inherits:''' DataSaver<GameSaveData><br/>
+'''Implements:''' ISaveCreator<GameSaveData><br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
+
+== Public Methods ==
+'''override IList<nowiki><SaveDataItem></nowiki> CreateItems()''
+* Creates and returns a list of SaveDataItems consisting of a GameSaveData instance.
+
+'''virtual GameSaveData CreateSave()'''
+* Creates and returns a single GameSaveData using the subsavers attached to the same GameObject.
+
+'''virtual GameSaveData CreateSave(int slotNumber)'''
+* Like the no-arg version, but assigns the GameSaveData the passed slot number before returning it.
+
+'''virtual GameSaveData CreateSave(SaveSlot saveSlot)'''
+* Like the no-arg version, but assigns the GameSaveData the number of the passed slot before returning it.
+
