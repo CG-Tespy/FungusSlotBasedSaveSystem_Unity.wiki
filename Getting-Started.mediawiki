@@ -1,0 +1,77 @@
+== How the System Works, in a Nutshell ==
+
+There are two components that handle saving and loading, respectively: the '''GameSaver''' and '''GameLoader'''. One of each should be in every scene. The former produces '''GameSaveData''' instances on demand, which can then be written to or read from the disk. Or loaded, which is the GameLoader's job.
+
+GameSaveData is a class in the system meant to keep track of all the state you want loaded (that Unity itself doesn't handle). By default, the system only has it contain the state of '''Fungus's built-in Flowcharts''', and (if you import the provided optional scripts) the '''Slot-based Narrative Log System''' [https://github.com/CG-Tespy/Fungus-Slot-based-Narrative-System right here.]
+
+'''''The system's made to be extensible''''', so you can have other types saved and loaded in your game.
+----
+== Handling the Save System ==
+
+You need an instance of this system's '''SaveManager''' component, which is different from Fungus's built-in one. It not only keeps track of saves, but also manages the saving and loading through the GameSaver and GameLoader. It also handles reading and writing to disk through its SaveReader and SaveWriter fields. Note that '''by default, it reads and writes save files in JSON.'''<br/><br/>
+
+It's what you mainly use to access the system at its core, as you can see from its API documentation.
+
+----
+== What about the UI? ==
+
+The built-in UI components are there to integrate the UI with the save system as it should. Like a button click loading GameSaveData from the currently-selected slot.<br/><br/>
+The components of it are the:
+
+* '''SaveMenu:''' Main interface for the save system overall
+* '''SaveSlot:''' Displays things about the GameSaveData assigned to them, and are what you click to decide what save file to load from or save to.
+* '''SaveSlotManager:''' Manages the SaveSlots in response to actions done related to the saving and loading. <br/>
+
+The SaveMenu takes the SaveManager's job of being the main save system system interface, with the latter being a submodule of the former.<br/>
+
+The SaveSlotManager does its thing mainly by responding to actions related to saving and loading.
+
+----
+== UI Design Limitations? ==
+
+Other than it being slot-based (just have at least one object set to hold the slots), you can set up your save UI any way you like. Just make sure you have the components in place with the right fields set in the Inspector. I suggest using the SaveMenu prefab as a base and working from there.
+
+----
+
+== How do I extend this for other types? ==
+
+First, subclass these classes.<br/>
+
+* '''SaveData:''' Contains the state to save.<br/>
+* '''DataSaver<TSaveData>:''' Creates instances of your SaveData subclass, encapsulates each into a SaveDataItem, and returns a list of said items for the GameLoader to work with.<br/>
+* '''SaveLoader<TSaveData>:''' Takes an instance of your SaveData subclass (or a SaveDataItem encapsulating it) and loads state from it appropriately.<br/><br/>
+
+Then add your custom DataSaver component to the GameObject with the GameSaver. Then add your custom SaveLoader component to the GameObject with the GameLoader. <br/>
+
+You might want to change the loadPriority field in your custom SaveLoader, in case you need its data type to be loaded sooner or later than others.<br/>
+
+Lastly, test your new classes and make sure they work. 
+
+----
+
+== Can I make a UI-less save system with this, like what Pokemon has? ==
+
+Where you press Continue on the title screen, and the one save slot is loaded? Sure, you can! Just make sure to have the right components in each scene, which are the: <br/><br/>
+
+* '''GameLoader''' ''and its subloaders''
+* '''GameSaver''' ''and its subsavers''
+* '''SaveManager,''' ''with a SaveReader and SaveWriter assigned to it''<br/><br/>
+
+You then use the SaveManager as the main interface for the save system as a whole.
+
+-
+
+== That's a lot to read... ==
+
+I hope these flowcharts help: <br/>
+
+* '''Saving process:''' https://docs.google.com/drawings/d/1hP4OlqFDEISaYuaMnEIgkancQZ4qYyjj5y4x6d47mKA/edit?usp=sharing
+* '''Loading on startup:''' https://docs.google.com/drawings/d/1-XGeUm6tf-4T17IeFhBaA0ShrhyE09YxqYCBAjz9rBA/edit?usp=sharing
+* '''Loading on demand:''' https://docs.google.com/drawings/d/1FgPHBJW-oFwqj1B3IcN48Uh3A0CbtlK-QvtS2XrP8R4/edit?usp=sharing
+* '''Deleting saves:''' https://docs.google.com/drawings/d/1g1Va4Nq_UlAYUNIivbJLpNH9wvKpHg-sFdeQqK84ArI/edit?usp=sharing
+
+----
+
+== I could use more help with the system. ==
+There's the API docs on this wiki. You can also create an Issue thread on the repo asking for help. Constructive feedback is also welcome.
+
