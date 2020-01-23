@@ -49,7 +49,7 @@ Lastly, test your new classes and make sure they work.
 
 ----
 
-== Can I make a UI-less save system with this, like what Pokemon has? ==
+== Can I make a not-truly-slot-based save system with this, like what Pokemon has? ==
 
 Where you press Continue on the title screen, and the one save slot is loaded? Sure, you can! Just make sure to have the right components in each scene, which are the: <br/><br/>
 
