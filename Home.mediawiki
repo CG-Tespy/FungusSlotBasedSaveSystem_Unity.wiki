@@ -48,5 +48,6 @@ Welcome to the Fungus-Slot-based-Save-System wiki! Go [[Getting Started|here]] t
 [[SaveSystemSignals_ClassAPI|SaveSystemSignals]]<br/>
 
 == Other ==
-[[Known-Issues|Known Issues]] <br/>
+=== Known Issues ===
+[[Known-Issues|Click here]] <br/>
 
