@@ -47,6 +47,10 @@ Welcome to the Fungus-Slot-based-Save-System wiki! Go [[Getting Started|here]] t
 === Static Classes ===
 [[SaveSystemSignals_ClassAPI|SaveSystemSignals]]<br/>
 
+== Tutorials ==
+=== How To Use Progress Markers ==
+[[Progress-Marker-Tutorial|Click here]] <br/>
+
 == Other ==
 === Known Issues ===
 [[Known-Issues|Click here]] <br/>
