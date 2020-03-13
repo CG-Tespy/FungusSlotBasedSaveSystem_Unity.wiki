@@ -46,3 +46,6 @@ Welcome to the Fungus-Slot-based-Save-System wiki! Go [[Getting Started|here]] t
 
 === Static Classes ===
 [[SaveSystemSignals_ClassAPI|SaveSystemSignals]]<br/>
+
+[[Known Issues|== Known Issues ==]] <br/>
+
