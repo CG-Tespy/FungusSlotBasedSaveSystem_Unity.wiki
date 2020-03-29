@@ -56,5 +56,5 @@ Welcome to the Fungus-Slot-based-Save-System wiki! Go [[Getting Started|here]] t
 [[Known-Issues|Click here]] <br/>
 
 === Planned or In-Progress Features ===
-* Default SaveSlots having individual fields for the date it was last saved to. The contents of said fields will be based on the player's current locale, rather than any hard-coded format.
+[[Planned-Or-In-Progress-Features|Click here]] <br/>
 
