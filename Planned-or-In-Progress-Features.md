@@ -1,1 +1,2 @@
 * Default SaveSlots having individual fields for the date it was last saved to. The contents of said fields will be based on the player's current locale, rather than any hard-coded format.
+* A more modular implementation of the SaveSlots
