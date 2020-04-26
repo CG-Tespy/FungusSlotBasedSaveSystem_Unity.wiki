@@ -4,5 +4,5 @@
 
 
 == Workarounds ==
-1. Simply don't do that. There are no use cases where you'd want to do that for an actual game. <br/>
+1. Simply don't do that. <br/>
 2. Use Invoke Event instead of Invoke Method to save the game, and make sure there is at least a one-second delay applied to it. This should keep the saving from happening upon loading the save it made.
