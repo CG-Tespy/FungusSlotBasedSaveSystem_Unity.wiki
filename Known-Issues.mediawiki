@@ -1,6 +1,6 @@
 == Issues ==
-1. When the first command in a block is an Invoke Method command that invokes the SaveManager's AddSave command, the save it creates causes an error when loaded. <br/>
+1. When the first command in a block is an Invoke Method command that invokes the SaveManager's AddSave command, and you have one right after that loads the save the first one made, the game freezes. <br/>
 
 
 == Workarounds ==
-1. Have the command not be the first. Also have it under a Set Menu Dialog command. <br/>
+1. Simply don't do that. There are no use cases where you'd want to do that for an actual game. <br/>
