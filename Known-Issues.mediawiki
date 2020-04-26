@@ -1,6 +1,8 @@
 == Issues ==
 1. When the first command in a block is an Invoke Method command that invokes the SaveManager's AddSave command, and you have one right after that loads the save the first one made, the game freezes. <br/>
+2. When you use an Invoke Event or Invoke Method command to call the SaveManager's AddSave function, when you load that save, said command gets executed again, making the game save right after it loaded a file. That can cause performance issues, and perhaps issues with reading files later.
 
 
 == Workarounds ==
 1. Simply don't do that. There are no use cases where you'd want to do that for an actual game. <br/>
+2. Use Invoke Event instead of Invoke Method to save the game, and make sure there is at least a one-second delay applied to it. This should keep the saving from happening upon loading the save it made.
