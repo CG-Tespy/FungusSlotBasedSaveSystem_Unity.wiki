@@ -1,6 +1,6 @@
 Contains the state of an entire playthrough, containing all the relevant types of save data the game uses. This is what's meant to be loaded from a title screen or a save menu.
 
-'''Inherits from:''' SaveData
+'''Inherits from:''' [[SaveData_ClassAPI|SaveData]]
 
 '''Namespace:''' CGTUnity.Fungus.SaveSystem
 
