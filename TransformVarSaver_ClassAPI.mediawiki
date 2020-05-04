@@ -1,0 +1,8 @@
+Saves the state of all Transform variables belonging to specified Flowcharts.
+
+'''Inherits from:''' [[DataSaver_ClassAPI|DataSaver]]<nowiki><</nowiki>[[TransformVarData_ClassAPI|TransformVarData]]><nowiki></nowiki><br/>
+'''Namespace:''' CGTUnity.Fungus.NarrativeLogSystem<br/>
+
+== Inspector Fields ==
+'''protected Flowchart[] flowcharts'''
+* The aforementioned specified Flowcharts.
