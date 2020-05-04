@@ -1,6 +1,6 @@
 Like Fungus' built-in SaveDataItem class, but slightly-modified to better fit the design of this slot-based save system.
 
-'''Inherits from:''' SaveData<br/>
+'''Inherits from:''' [[SaveData_ClassAPI|SaveData]]<br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
 == Public Properties ==
