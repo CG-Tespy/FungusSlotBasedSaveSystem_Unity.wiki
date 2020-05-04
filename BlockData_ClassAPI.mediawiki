@@ -1,6 +1,6 @@
 Contains data about the state of a Block in a Flowchart.
 
-'''Inherits from:''' SaveData<br/>
+'''Inherits from:''' [[SaveData_ClassAPI|SaveData]]<br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
 == Public Properties ==
