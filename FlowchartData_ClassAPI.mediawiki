@@ -1,6 +1,6 @@
 A modified version of Fungus's built-in FlowchartData. Each instance encapsulates the state of a single Flowchart, including its variables and blocks.
 
-'''Inherits from:''' SaveData<br/>
+'''Inherits from:''' [[SaveData_ClassAPI|SaveData]]<br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem  
 
 
