@@ -10,19 +10,31 @@ Part of the UI that is assigned GameSaveData, displays information about it, and
 '''Text descDisplay'''
 * Displays the description tied to the GameSaveData assigned to it, if any.
 
+'''Text descDisplay'''
+* Displays the last-written date for the save data this slot is holding at any given time.
+
+'''protected StandardFormat dateFormat'''
+* The .NET Standard format to display the date in.
+
+'''protected bool refreshContinuously'''
+* Whether or not this updates its displays every frame.
+
 == Public Properties ==
 '''RectTransform rectTransform'''
 * '''Readable:''' yes
-* '''Writable''': no
+* '''Writable''': yes
 
 '''virtual int Number'''
 * '''Readable:''' yes
-* '''Writable''': no
+* '''Writable''': yes
 
 '''virtual string Description'''
 * '''Readable:''' yes
-* '''Writable''': no
+* '''Writable''': yes
 
+'''virtual DateTime Date'''
+* '''Readable:''' yes
+* '''Writable''': yes
 
 '''virtual GameSaveData SaveData'''
 * '''Readable:''' yes
@@ -30,6 +42,10 @@ Part of the UI that is assigned GameSaveData, displays information about it, and
 ----
 
 == Public Methods ==
+
+'''virtual void UpdateDisplays()'''
+* Updates the contents of the display fields based on the save data the slot is holding at the time.
+
 '''virtual void Clear()'''
 * Unassigns its SaveData from itself, updating this instance's displays accordingly.
 
