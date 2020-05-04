@@ -1,0 +1,4 @@
+This restores the states of Transforms in Flowchart Transform variables. Specifically, their positions, rotations, and local scales.
+
+'''Inherits from:''' [[SaveLoader_ClassAPI|SaveLoader]]<nowiki><TransformVarData></nowiki><br/>
+'''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
