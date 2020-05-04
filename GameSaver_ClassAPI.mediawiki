@@ -1,6 +1,6 @@
 Main object creating GameSaveData. Relies on other DataSavers attached to the same GameObject to do the bulk of the work.
 
-'''Inherits:''' DataSaver<GameSaveData><br/>
+'''Inherits:''' [[DataSaver_ClassAPI|DataSaver]]<nowiki><</nowiki>[[GameSaveData_ClassAPI|GameSaveData]]<nowiki>></nowiki><br/>
 '''Implements:''' ISaveCreator<GameSaveData><br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
