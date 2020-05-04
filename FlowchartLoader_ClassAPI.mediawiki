@@ -1,4 +1,6 @@
-Default module for loading into the scene's Flowcharts.
+Default module for loading the scene's Flowcharts. It not only restores the states of a Flowchart's value-type variables (Boolean, Float, Integer, String, Vector2, Vector3, and Color), it also has them execute the commands they were executing when the save file was made.
+
+For example, if the game was saved while a Say Dialog was running, said dialogue will be executed as soon as the save is loaded.
 
 '''Inherits from:''' <nowiki>SaveLoader<FlowchartData></nowiki><br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
