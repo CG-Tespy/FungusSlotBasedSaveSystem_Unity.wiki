@@ -1,6 +1,6 @@
 Writes saves to disk to be later retrieved, usually when the game starts up.
 
-'''Inherits from:''' SaveFileAccessor<br/>
+'''Inherits from:''' [[SaveFileAccessor_ClassAPI|SaveFileAccessor]]<br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
 == Inspector Fields ==
