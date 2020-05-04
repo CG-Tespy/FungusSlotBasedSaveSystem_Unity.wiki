@@ -1,6 +1,6 @@
 Contains the state of a NarrativeLog from [https://github.com/CG-Tespy/Fungus-Slot-based-Narrative-System this system.] Depends on said system.
 
-'''Inherits from:''' SaveData<br/>
+'''Inherits from:''' [[SaveData_ClassAPI|SaveData]]<br/>
 '''Namespace:''' CGTUnity.Fungus.NarrativeLogSystem<br/>
 
 == Public Properties ==
