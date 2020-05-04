@@ -1,6 +1,6 @@
 Reads saves from disk into GameSaveDatas for the rest of the system to work with. 
 
-'''Inherits from:''' SaveDiskAccessor<br/>
+'''Inherits from:''' [[SaveDiskAccessor_ClassAPI|SaveDiskAccessor]]<br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
 == Inspector Fields ==
