@@ -1,9 +1,9 @@
 Default module for creating save data for Flowcharts in the current scene.
 
-'''Inherits:''' DataSaver<nowiki><FlowchartData></nowiki><br/>
+'''Inherits:''' [[DataSaver_ClassAPI|DataSaver]]<nowiki><</nowiki>[[FlowchartData_ClassAPI|FlowchartData]]<nowiki>></nowiki><br/>
 '''Implements:''' 
-* <nowiki>ISaveCreator<FlowchartData, Flowchart> </nowiki>
-* <nowiki>IGroupSaver<FlowchartData></nowiki>
+* ISaveCreator<nowiki><</nowiki>[[FlowchartData_ClassAPI|FlowchartData]], Flowchart<nowiki>></nowiki>
+* IGroupSaver<nowiki><</nowiki>[[FlowchartData_ClassAPI|FlowchartData]]>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
 == Inspector Fields ==
