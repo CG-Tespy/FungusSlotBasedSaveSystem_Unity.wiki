@@ -2,7 +2,7 @@ Default module for loading the scene's Flowcharts. It not only restores the stat
 
 For example, if the game was saved while a Say Dialog was running, said dialogue will be executed as soon as the save is loaded.
 
-'''Inherits from:''' [[SaveLoader_ClassAPI|SaveLoader]]<nowiki><FlowchartData></nowiki><br/>
+'''Inherits from:''' [[SaveLoader_ClassAPI|SaveLoader]]<nowiki><</nowiki>[[FlowchartData_ClassAPI|FlowchartData]]<nowiki>></nowiki><br/>
 '''Namespace:''' CGTUnity.Fungus.SaveSystem<br/>
 
 == Public Methods ==
