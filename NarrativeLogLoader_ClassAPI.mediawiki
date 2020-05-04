@@ -1,6 +1,6 @@
 Loads state from a NarrativeLogData object into the NarrativeLog in the scene. Said log must be from [https://github.com/CG-Tespy/Fungus-Slot-based-Narrative-System this system.] This class depends on said system.
 
-'''Inherits from:''' <nowiki>SaveLoader<NarrativeLogData></nowiki><br/>
+'''Inherits from:''' [[SaveLoader_ClassAPI|SaveLoader]]<nowiki><</nowiki>[[NarrativeLogData_ClassAPI|NarrativeLogData]]<nowiki>></nowiki> <br/>
 '''Namespace:''' CGTUnity.Fungus.NarrativeLogSystem<br/>
 
 == Public Methods ==
