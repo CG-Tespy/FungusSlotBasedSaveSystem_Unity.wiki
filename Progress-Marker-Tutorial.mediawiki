@@ -10,7 +10,7 @@ Let's say that you want a "Hey, welcome back!" sound clip to play every time a p
 4. If said marker was the last one executed before a particular save was made, then when that save is loaded, the block should execute and the player should get a verbal welcome.<br/>
 
 === How Does This Work Behind the Scenes? ===
-While a save file is being made, it registers the key for the last Progress Marker command executed. When the save is loaded, the system searches for every Save Data Loaded event in the scene. Each event within the key within its array gets its block executed.
+While a save file is being made, it registers the key for the last Progress Marker command executed. When the save is loaded, the system searches for every Save Data Loaded event in the scene. Each event that has the key within its array gets its block executed.
 
 === Notes ===
 1. If the array for a Save Data Loaded event is empty, the block it's on executes regardless of which Progress Marker's key is registered in the save file.<br/>
