@@ -73,5 +73,5 @@ I hope these flowcharts help: <br/>
 ----
 
 == I could use more help with the system. ==
-There's the API docs on this wiki. You can also create an Issue thread on the repo asking for help. Constructive feedback is also welcome.
+There's the API docs on this wiki. You can also create an Issue thread on the repo asking for help. You can also email me at the address I mentioned on the repo's main page. Constructive feedback is also welcome.
 
