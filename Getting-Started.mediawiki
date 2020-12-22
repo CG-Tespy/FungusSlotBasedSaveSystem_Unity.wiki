@@ -2,7 +2,9 @@
 
 There are two components that handle saving and loading, respectively: the '''GameSaver''' and '''GameLoader'''. One of each should be in every scene. The former produces '''GameSaveData''' instances on demand, which can then be written to or read from the disk. Or loaded, which is the GameLoader's job.
 
-GameSaveData is a class in the system meant to keep track of all the state you want loaded (that Unity itself doesn't handle). By default, the system only has it contain the state of '''Fungus's built-in Flowcharts''', and (if you import the provided optional scripts) the '''Slot-based Narrative Log System''' [https://github.com/CG-Tespy/Fungus-Slot-based-Narrative-System right here.]
+GameSaveData is a class in the system meant to keep track of all the state you want loaded (that Unity itself doesn't handle). By default, the system only has it contain the state of '''Fungus's built-in Flowcharts''', and (if you import the provided optional scripts) the '''Slot-based Narrative Log System (SBNLS)''' [https://github.com/CG-Tespy/Fungus-Slot-based-Narrative-System right here.] 
+
+Note that if you're using a later version of Fungus (3.13 or later), you'd best not import the SBNLS linked above; that will cause errors.
 
 '''''The system's made to be extensible''''', so you can have other types saved and loaded in your game.
 ----
