@@ -56,8 +56,6 @@ Lastly, test your new classes and make sure they work.
 
 Where you press Continue on the title screen and the one save slot is loaded? Sure you can! Just don't let the user access the save menu UI, making sure to use the SaveManager to create and load saves as appropriate.
 
--
-
 == That's a lot to read... ==
 
 I hope these flowcharts help: <br/>
